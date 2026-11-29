@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective date:** November 2, 2026
+**Effective date:** November 29, 2026
 
 This Privacy Policy explains how SuperCritical Materials ("SuperCritical Materials," "we," "us") collects, uses and protects personal information when you visit supercritical.one (the "Site"), contact us, or subscribe to our newsletter.
 
@@ -21,9 +21,9 @@ We are the controller of the personal information described in this policy.
 - **Contact form:** your name, email address, company, and anything you include in your message.
 - **Newsletter signup:** your email address (and name, if you provide it).
 
-**Information collected automatically, only with your consent**
+**Information collected automatically through analytics cookies**
 
-If you accept analytics cookies, Google Analytics collects information about how you use the Site, such as pages viewed, time on page, approximate location (country/city), device and browser type, and how you arrived (for example, a search engine or LinkedIn). Google Analytics 4 does not log or store full IP addresses.
+If analytics cookies are allowed (see Cookies below), Google Analytics collects information about how you use the Site, such as pages viewed, time on page, approximate location (country/city), device and browser type, and how you arrived (for example, a search engine or LinkedIn). Google Analytics 4 does not log or store full IP addresses. With the same permission, Microsoft Clarity records how visitors interact with pages (such as clicks, scrolling and mouse movement) to help us find usability problems; it masks text you type into forms.
 
 **Information collected for security and site delivery**
 
@@ -33,7 +33,7 @@ When you visit the Site, our hosting provider and the services below process bas
 
 - To respond to your inquiries and communicate with you about our products and services.
 - To send our newsletter, if you subscribed. Every email includes an unsubscribe link.
-- To understand how the Site is used and improve it (only if you consent to analytics).
+- To understand how the Site is used and improve it (only where analytics cookies are allowed).
 - To protect the Site and our forms from spam, fraud and abuse.
 - To comply with legal obligations.
 
@@ -49,10 +49,13 @@ If you are in the European Economic Area or the United Kingdom, we rely on:
 
 We use a cookie banner so you can choose which non-essential cookies to allow.
 
+- **If you are in the European Economic Area, the United Kingdom or Switzerland,** analytics cookies stay off unless you accept them.
+- **If you are elsewhere,** analytics cookies are on by default. You can turn them off at any time by choosing **Decline** in the banner or through **Cookie settings**.
+
 | Category | Purpose | Examples | When it's set |
 |---|---|---|---|
 | Strictly necessary | Remembers your cookie choices | `cc_cookie` | Always |
-| Analytics | Measures Site usage via Google Analytics | `_ga`, `_ga_*` | Only if you accept |
+| Analytics | Measures Site usage via Google Analytics and Microsoft Clarity | `_ga`, `_ga_*`, `_clck`, `_clsk` | EEA, UK and Switzerland: only if you accept. Elsewhere: by default, unless you decline |
 
 You can change your choices at any time using the **Cookie settings** link in the footer of every page. You can also block or delete cookies in your browser settings.
 
@@ -61,8 +64,9 @@ You can change your choices at any time using the **Cookie settings** link in th
 We share personal information only with service providers that help us run the Site. Each processes data under its own privacy terms:
 
 - **Netlify** (website hosting and contact form processing) – [netlify.com/privacy](https://www.netlify.com/privacy/)
-- **Google Analytics** (Site analytics, only with your consent) – [policies.google.com/privacy](https://policies.google.com/privacy)
-- **Google reCAPTCHA** (spam protection on our contact form) – [policies.google.com/privacy](https://policies.google.com/privacy)
+- **Google Tag Manager** (loads our analytics tools; it does not set cookies itself) – [policies.google.com/privacy](https://policies.google.com/privacy)
+- **Google Analytics** (Site analytics, subject to your cookie choices) – [policies.google.com/privacy](https://policies.google.com/privacy)
+- **Microsoft Clarity** (usage and session analytics, subject to your cookie choices) – [privacy.microsoft.com/privacystatement](https://privacy.microsoft.com/privacystatement)
 - **Google Fonts** (displays the typeface used on the Site; your browser connects to Google's servers, which may receive your IP address) – [policies.google.com/privacy](https://policies.google.com/privacy)
 - **[Newsletter provider, e.g. Mailchimp]** (newsletter delivery) – [link to provider's privacy policy]
 

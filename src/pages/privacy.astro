@@ -9,7 +9,7 @@ import PageHero from '../components/PageHero.astro';
 >
   <PageHero title="Privacy Policy" />
   <article class="policy mx-auto grid w-[90%] gap-4 py-14 text-[15.8px] leading-[1.52] min-[981px]:px-[240px] min-[981px]:py-20">
-    <p><strong>Effective date:</strong> November 2, 2026</p>
+    <p><strong>Effective date:</strong> November 29, 2026</p>
     <p>
       This Privacy Policy explains how SuperCritical Materials ("SuperCritical Materials," "we," "us") collects, uses and
       protects personal information when you visit supercritical.one (the "Site"), contact us, or subscribe to our
@@ -31,11 +31,13 @@ import PageHero from '../components/PageHero.astro';
       <li><strong>Contact form:</strong> your name, email address, company, and anything you include in your message.</li>
       <li><strong>Newsletter signup:</strong> your email address (and name, if you provide it).</li>
     </ul>
-    <p><strong>Information collected automatically, only with your consent</strong></p>
+    <p><strong>Information collected automatically through analytics cookies</strong></p>
     <p>
-      If you accept analytics cookies, Google Analytics collects information about how you use the Site, such as pages
+      If analytics cookies are allowed (see Cookies below), Google Analytics collects information about how you use the Site, such as pages
       viewed, time on page, approximate location (country/city), device and browser type, and how you arrived (for
-      example, a search engine or LinkedIn). Google Analytics 4 does not log or store full IP addresses.
+      example, a search engine or LinkedIn). Google Analytics 4 does not log or store full IP addresses. With the same
+      permission, Microsoft Clarity records how visitors interact with pages (such as clicks, scrolling and mouse
+      movement) to help us find usability problems; it masks text you type into forms.
     </p>
     <p><strong>Information collected for security and site delivery</strong></p>
     <p>
@@ -47,7 +49,7 @@ import PageHero from '../components/PageHero.astro';
     <ul class="list-disc space-y-1 pl-5">
       <li>To respond to your inquiries and communicate with you about our products and services.</li>
       <li>To send our newsletter, if you subscribed. Every email includes an unsubscribe link.</li>
-      <li>To understand how the Site is used and improve it (only if you consent to analytics).</li>
+      <li>To understand how the Site is used and improve it (only where analytics cookies are allowed).</li>
       <li>To protect the Site and our forms from spam, fraud and abuse.</li>
       <li>To comply with legal obligations.</li>
     </ul>
@@ -62,6 +64,16 @@ import PageHero from '../components/PageHero.astro';
 
     <h2 class="label mt-6 text-[24px] leading-snug text-accent">Cookies</h2>
     <p>We use a cookie banner so you can choose which non-essential cookies to allow.</p>
+    <ul class="list-disc space-y-1 pl-5">
+      <li>
+        <strong>If you are in the European Economic Area, the United Kingdom or Switzerland,</strong> analytics cookies
+        stay off unless you accept them.
+      </li>
+      <li>
+        <strong>If you are elsewhere,</strong> analytics cookies are on by default. You can turn them off at any time by
+        choosing <strong>Decline</strong> in the banner or through <strong>Cookie settings</strong>.
+      </li>
+    </ul>
     <div class="overflow-x-auto">
       <table>
         <thead>
@@ -81,9 +93,9 @@ import PageHero from '../components/PageHero.astro';
           </tr>
           <tr>
             <td>Analytics</td>
-            <td>Measures Site usage via Google Analytics</td>
-            <td><code>_ga</code>, <code>_ga_*</code></td>
-            <td>Only if you accept</td>
+            <td>Measures Site usage via Google Analytics and Microsoft Clarity</td>
+            <td><code>_ga</code>, <code>_ga_*</code>, <code>_clck</code>, <code>_clsk</code></td>
+            <td>EEA, UK and Switzerland: only if you accept. Elsewhere: by default, unless you decline</td>
           </tr>
         </tbody>
       </table>
@@ -101,12 +113,16 @@ import PageHero from '../components/PageHero.astro';
         <a href="https://www.netlify.com/privacy/" target="_blank" rel="noopener noreferrer">netlify.com/privacy</a>
       </li>
       <li>
-        <strong>Google Analytics</strong> (Site analytics, only with your consent) –
+        <strong>Google Tag Manager</strong> (loads our analytics tools; it does not set cookies itself) –
         <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>
       </li>
       <li>
-        <strong>Google reCAPTCHA</strong> (spam protection on our contact form) –
+        <strong>Google Analytics</strong> (Site analytics, subject to your cookie choices) –
         <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>
+      </li>
+      <li>
+        <strong>Microsoft Clarity</strong> (usage and session analytics, subject to your cookie choices) –
+        <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer">privacy.microsoft.com/privacystatement</a>
       </li>
       <li>
         <strong>Google Fonts</strong> (displays the typeface used on the Site; your browser connects to Google's servers, which may receive your IP address) –

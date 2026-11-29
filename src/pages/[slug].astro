@@ -18,7 +18,13 @@ const { news } = loadPages();
 const subtitles = subtitlesOf(post.data);
 ---
 
-<Base title={post.data.title} description={subtitles[0] ?? post.data.dateline} section="news">
+<Base
+  title={post.data.title}
+  description={subtitles[0] ?? post.data.dateline}
+  section="news"
+  ogType="article"
+  image={post.data.image}
+>
   <PageHero />
   <article class="mx-auto grid w-[90%] gap-4 py-14 min-[981px]:w-full min-[981px]:px-[150px] min-[981px]:py-20">
     <p class="text-[28px] leading-tight text-accent min-[981px]:text-[36px]">
