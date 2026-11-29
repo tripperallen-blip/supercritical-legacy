@@ -44,6 +44,22 @@ const hasMarketing = false;
         ad_user_data: 'denied',
         ad_personalization: 'denied'
       });
+      // Returning visitor: apply their saved banner choice before GTM starts,
+      // so tags that fire on page load (e.g. Clarity) already respect it.
+      try {
+        var saved = document.cookie.match(/(?:^|; )cc_cookie=([^;]*)/);
+        if (saved) {
+          var cats = JSON.parse(decodeURIComponent(saved[1])).categories || [];
+          var analytics = cats.indexOf('analytics') > -1 ? 'granted' : 'denied';
+          var marketing = cats.indexOf('marketing') > -1 ? 'granted' : 'denied';
+          gtag('consent', 'update', {
+            analytics_storage: analytics,
+            ad_storage: marketing,
+            ad_user_data: marketing,
+            ad_personalization: marketing
+          });
+        }
+      } catch (e) {}
     </script>
 
     {/* 2. Google Tag Manager */}
