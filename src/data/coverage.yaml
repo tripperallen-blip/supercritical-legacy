@@ -1,3 +1,15 @@
+- outlet: "Chemical Engineering"
+  logo: "/assets/news/chemical-engineering.png"
+  title: "Demonstration planned for extracting uranium from seawater"
+  date: 2026-12-01
+  dateLabel: "Dec 1, 2026"
+  url: "https://www.chemengonline.com/demonstration-planned-for-technology-that-extracts-uranium-from-seawater/"
+- outlet: "MINING.COM"
+  logo: "/assets/news/mining-com.png"
+  title: "Op-Ed: Nuclear’s next supply challenge is the fuel-cycle gap"
+  date: 2026-11-29
+  dateLabel: "Nov 29, 2026"
+  url: "https://www.mining.com/op-ed-nuclears-next-supply-challenge-is-the-fuel-cycle-gap/"
 - outlet: "Energy Metal News"
   logo: "/assets/news/energy-metal-news.png"
   title: "Seawater Uranium Adsorbents Face a Michigan Stress Test"
